@@ -22,7 +22,7 @@ os.makedirs(output_dir, exist_ok=True)
 
 plt.figure(figsize=(10, 6))
 plt.plot(m, s, 'b-', label='Original signal s(n)')
-plt.plot(m, x, 'r-', label='Noisy signal x(n)')
+plt.plot(m, x, 'k--', label='Noisy signal x(n)', alpha=0.5)
 plt.plot(m, y, 'g-', label=f'Filtered signal y(n) (M={M})')
 plt.grid(True)
 plt.title(f'MAF Filtered Sawtooth Signal (M={M})')

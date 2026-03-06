@@ -38,22 +38,3 @@ plt.tight_layout()
 plt.savefig(os.path.join(
     output_dir, 'task-2-6-filtered-comparison-M5-M10.png'), dpi=150)
 plt.show()
-
-for M in M_values:
-    b = np.ones(M) / M
-    a = 1
-    y = signal.lfilter(b, a, x)
-
-    plt.figure(figsize=(10, 6))
-    plt.plot(m, s, 'b-', label='Original signal s(n)')
-    plt.plot(m, x, 'r-', label='Noisy signal x(n)')
-    plt.plot(m, y, 'g-', label=f'Filtered signal y(n) (M={M})')
-    plt.grid(True)
-    plt.title(f'MAF Filtered Signal (M={M})')
-    plt.xlabel('Time index n')
-    plt.ylabel('Amplitude')
-    plt.legend()
-    plt.tight_layout()
-    plt.savefig(os.path.join(
-        output_dir, f'task-2-6-filtered-M{M}.png'), dpi=150)
-    plt.show()
