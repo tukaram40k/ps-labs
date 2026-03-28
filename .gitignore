@@ -2,6 +2,9 @@
 .idea
 .venv
 
+.DS_Store
+lab*/*.md
+
 # Latex
 .latex
 *.aux
