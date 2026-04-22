@@ -5,6 +5,8 @@
 .DS_Store
 lab*/*.md
 
+*/__pycache__/
+
 # Latex
 .latex
 *.aux
